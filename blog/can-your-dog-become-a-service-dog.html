@@ -212,7 +212,7 @@ footer{margin-top:70px;background:#f6f6f5;padding:44px 20px 100px;font-size:14px
   document.addEventListener('keydown',function(e){if(e.key==='Escape')closePop();});
   /* booking finished: move the whole window to /thank-you */
   window.addEventListener('message',function(e){
-    if((e.origin===location.origin||e.origin==='https://tyonilo.com')&&e.data&&e.data.type==='lp-thankyou')location.href='/thank-you';
+    if((e.origin===location.origin||e.origin==='https://tyonilo.com')&&e.data&&e.data.type==='lp-thankyou'){var q=''; try{var p=new URLSearchParams(); if(e.data.start)p.set('start',String(e.data.start).slice(0,40)); if(e.data.name)p.set('n',String(e.data.name).split(' ')[0].slice(0,30)); q=p.toString();}catch(x){}location.href='/thank-you'+(q?'?'+q:'');}
   });
   document.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href^="tel:"]');

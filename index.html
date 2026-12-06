@@ -367,7 +367,7 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
 
   /* ---- booking finished inside the iframe: move the whole window to /thank-you ---- */
   window.addEventListener('message', function(e){
-    if ((e.origin === location.origin || e.origin === 'https://tyonilo.com') && e.data && e.data.type === 'lp-thankyou') { location.href = '/thank-you'; return; }
+    if ((e.origin === location.origin || e.origin === 'https://tyonilo.com') && e.data && e.data.type === 'lp-thankyou') { var q=''; try{var p=new URLSearchParams(); if(e.data.start)p.set('start',String(e.data.start).slice(0,40)); if(e.data.name)p.set('n',String(e.data.name).split(' ')[0].slice(0,30)); q=p.toString();}catch(x){} location.href = '/thank-you' + (q ? '?' + q : ''); return; }
     if (location.search.indexOf('lpdebug=1') > -1 && e.origin.indexOf('sovereigndogtraining.com') > -1) {
       window.dataLayer.push({event: 'ghl_message_debug', ghl_data: JSON.stringify(e.data).slice(0, 500)});
       try{ console.log('GHL message', e.data); }catch(x){}
