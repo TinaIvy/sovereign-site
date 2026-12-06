@@ -126,8 +126,8 @@ li::before{content:'';position:absolute;left:0;top:11px;width:10px;height:2px;ba
     if(++t<10)return;
     done=true;clearInterval(iv);
     try{
-      var id=(window.LP&&window.LP.id)||'';if(!id)return;
-      fetch('https://omrrbmbyvbxwhjyujuyz.supabase.co/functions/v1/visit-track',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({lp_id:id,event:'prepare_view'}),keepalive:true}).catch(function(){});
+      var id=(window.LP&&window.LP.id)||'';var c=(new URLSearchParams(location.search).get('c')||'').toLowerCase();if(!/^[a-f0-9]{16,64}$/.test(c))c='';if(!id&&!c)return;
+      fetch('https://omrrbmbyvbxwhjyujuyz.supabase.co/functions/v1/visit-track',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({lp_id:id,c:c,event:'prepare_view'}),keepalive:true}).catch(function(){});
     }catch(e){}
   },1000);
 })();
