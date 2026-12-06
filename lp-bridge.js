@@ -16,3 +16,14 @@
     try { e.source.postMessage(payload, e.origin); } catch (x) {}
   });
 })();
+
+/* Remembers the booked date and time for the thank-you page. The calendar sends it right before the page moves on to /thank-you. */
+(function () {
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://tyonilo.com' && e.origin !== 'https://www.tyonilo.com') return;
+    var d = e.data;
+    if (!d || d.type !== 'consultation-booked' || typeof d.start !== 'string') return;
+    if (isNaN(new Date(d.start).getTime())) return;
+    try { localStorage.setItem('lp_booked', JSON.stringify({ start: d.start, tz: String(d.tz || '').slice(0, 60), t: Date.now() })); } catch (x) {}
+  });
+})();

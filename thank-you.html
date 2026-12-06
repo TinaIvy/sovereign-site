@@ -121,6 +121,17 @@ li b{font-weight:500;color:#232323;display:block;font-size:17px;margin-bottom:2p
   }catch(e){}
 })();
 if(!window.LP_FRAMED)try{gtag('event','booking_thankyou',{lp_version:window.LP.version});}catch(e){}
+/* Shows the date and time the visitor just picked in the calendar (saved by lp-bridge.js). Only if it was saved in the last 6 hours. */
+(function(){try{
+  var b=JSON.parse(localStorage.getItem('lp_booked')||'null');
+  if(!b||!b.start||Date.now()-b.t>6*3600e3)return;
+  var d=new Date(b.start);if(isNaN(d.getTime()))return;
+  var o={timeZone:b.tz||undefined};
+  var day,time;
+  try{day=new Intl.DateTimeFormat('en-US',Object.assign({weekday:'long',month:'long',day:'numeric'},o)).format(d);time=new Intl.DateTimeFormat('en-US',Object.assign({hour:'numeric',minute:'2-digit',timeZoneName:'short'},o)).format(d);}
+  catch(e){day=new Intl.DateTimeFormat('en-US',{weekday:'long',month:'long',day:'numeric'}).format(d);time=new Intl.DateTimeFormat('en-US',{hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(d);}
+  var el=document.getElementById('when');el.textContent='Your consultation: '+day+' at '+time;el.hidden=false;
+}catch(e){}})();
 document.getElementById('prep').addEventListener('click',function(){try{gtag('event','prepare_click',{lp_version:window.LP.version});}catch(e){}});
 </script>
 </body>
