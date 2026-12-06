@@ -117,5 +117,20 @@ li::before{content:'';position:absolute;left:0;top:11px;width:10px;height:2px;ba
 </div>
 <div style="height:60px"></div>
 <script>try{gtag('event','prepare_view',{lp_version:window.LP.version});}catch(e){}</script>
+<script>
+/* Tells Tyonilo this visitor spent 10+ seconds on the page (tab visible), so it can count as a funnel step in Google Ads. Sent once. */
+(function(){
+  var t=0,done=false;
+  var iv=setInterval(function(){
+    if(document.visibilityState!=='visible'||done)return;
+    if(++t<10)return;
+    done=true;clearInterval(iv);
+    try{
+      var id=(window.LP&&window.LP.id)||'';if(!id)return;
+      fetch('https://omrrbmbyvbxwhjyujuyz.supabase.co/functions/v1/visit-track',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({lp_id:id,event:'prepare_view'}),keepalive:true}).catch(function(){});
+    }catch(e){}
+  },1000);
+})();
+</script>
 </body>
 </html><a class="fbook" href="/book-now" data-cta="float" aria-label="Book your free consultation"><span class="ic"><img src="/img/book-icon-gold.png" alt="" width="46" height="35"></span><span>Book<br>Now</span></a>
