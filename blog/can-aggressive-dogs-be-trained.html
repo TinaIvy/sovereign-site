@@ -3,17 +3,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>window.LP_VERSION='main_blog_can-aggressive-dogs-be-trained';</script>
 <script>
-/* Shared visitor ID + ad click IDs (first-party cookies, 90 days). Runs before any tag. */
+/* Shared visitor ID + ad click IDs (first-party cookies; sent by the server when possible so Safari keeps them longer). Runs before any tag. */
 (function(){
   function gc(n){var m=document.cookie.match('(?:^|; )'+n+'=([^;]*)');return m?decodeURIComponent(m[1]):'';}
   function sc(n,v){document.cookie=n+'='+encodeURIComponent(v)+';path=/;max-age=7776000;SameSite=Lax;Secure';}
+  var srv=gc('lp_s')==='1';
   var id=gc('lp_id');
-  if(!id){id=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():('lp'+Date.now().toString(36)+Math.random().toString(36).slice(2,10));sc('lp_id',id);}
+  if(!id){id=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():('lp'+Date.now().toString(36)+Math.random().toString(36).slice(2,10));if(!srv)sc('lp_id',id);}
   var q=new URLSearchParams(location.search),keys=['gclid','gbraid','wbraid','fbclid','msclkid','utm_source','utm_medium','utm_campaign','utm_term','utm_content'],a={};
   try{a=JSON.parse(gc('lp_attr')||'{}');}catch(e){}
   var changed=false;
   keys.forEach(function(k){var v=q.get(k);if(v){a[k]=v;changed=true;}});
-  if(changed)sc('lp_attr',JSON.stringify(a));
+  if(changed&&!srv)sc('lp_attr',JSON.stringify(a));
   if(!window.LP_KEEP_VERSION){sc('lp_v',window.LP_VERSION);}
   window.LP={id:id,attr:a,version:window.LP_KEEP_VERSION?(gc('lp_v')||'unknown'):window.LP_VERSION};
   window.dataLayer=window.dataLayer||[];
