@@ -4,3 +4,8 @@
 /links      /contact 302
 /home       /        301
 /index      /        301
+
+# printed QR codes: send visitors to the home page with campaign tags
+# (the site saves these tags and passes them to the booking calendar)
+/card       /?utm_source=qr&utm_medium=business-card&utm_campaign=sam-ivy-card  302
+/vet        /?utm_source=qr&utm_medium=flyer&utm_campaign=vet-office            302
