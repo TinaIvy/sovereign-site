@@ -211,6 +211,46 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
 @media(max-width:640px){.abt{flex-direction:column;align-items:center}.abt img{max-width:230px;width:100%}}
 </style>
 <link rel="icon" type="image/png" href="/img/favicon.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><style>.fbook{display:none}@media(min-width:901px){.fbook{display:flex;align-items:center;gap:12px;position:fixed;right:24px;bottom:24px;z-index:30;background:#fff;border-radius:999px;padding:8px 24px 8px 8px;box-shadow:0 8px 28px rgba(25,25,25,.22),0 1px 3px rgba(25,25,25,.12);text-decoration:none;transition:transform .15s,box-shadow .15s}.fbook:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(25,25,25,.26),0 1px 3px rgba(25,25,25,.12)}.fbook .ic{width:72px;height:72px;border-radius:50%;background:#191919;display:flex;align-items:center;justify-content:center;flex:0 0 auto}.fbook .ic img{width:46px;height:auto;display:block}.fbook span{font-family:'Montserrat',sans-serif;font-weight:600;font-size:17px;line-height:1.1;letter-spacing:.05em;color:#232323;text-transform:uppercase}}</style><script src="/lp-bridge.js" defer></script>
+<style>
+.herocta{display:none}@media(max-width:900px){.herocta{display:block}.copy .herocta{margin-top:20px}}
+.cc p{margin:14px 0 0;font-size:15px;line-height:1.6;font-weight:300;color:#4a4a4a}
+.cc p.cb{font-weight:500;color:#232323}
+.calcol .cc+.sub{margin:14px 0 14px}
+.prose{max-width:700px;margin:26px auto 0;text-align:left}
+.prose p{margin:0 0 16px;font-size:18px;line-height:1.7;font-weight:300;color:#4a4a4a}
+.prose p b{font-weight:500;color:#232323}
+.prose p.em{font-family:'Montserrat',sans-serif;font-weight:500;font-size:20px;line-height:1.5;color:#232323;border-left:3px solid #aa9262;padding-left:18px;margin-top:24px}
+.meth{margin-top:34px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;text-align:left}
+.pyr{list-style:none;margin:0;padding:0;width:100%;display:flex;flex-direction:column;gap:8px;align-items:center}
+.pyr li{display:block;text-align:center;padding:16px 14px;border-radius:4px;font-size:14px;line-height:1.4}
+.pyr b{display:block;font-family:'Montserrat',sans-serif;font-weight:500;font-size:16px;letter-spacing:.02em}
+.pyr span{display:block;margin-top:3px;font-size:14px;font-weight:300}
+.pyr .p3{width:48%;background:#191919;color:#fff}
+.pyr .p2{width:74%;background:#aa9262;color:#191919}
+.pyr .p1{width:100%;background:#f3eee3;color:#232323;border:1px solid #d9cdb3}
+.pyr .p1 span{color:#6e6e6e}
+.lst2{list-style:none;margin:30px auto 0;padding:0;max-width:700px;display:grid;grid-template-columns:1fr 1fr;gap:6px 36px;text-align:left}
+.lst2 li{position:relative;padding:8px 0 8px 24px;font-size:17px;line-height:1.45;color:#232323;border-bottom:1px solid #ecebe8}
+.lst2 li::before{content:'';position:absolute;left:0;top:21px;width:10px;height:2px;background:#aa9262}
+.sig{margin:20px 0 0;font-family:'Montserrat',sans-serif;font-weight:500;font-size:18px;color:#232323}
+.sig span{display:block;margin-top:2px;font-family:'Jost',sans-serif;font-weight:300;font-size:15px;color:#6e6e6e}
+.dark{background:#191919;padding:88px 0 80px;color:#fff;text-align:center}
+.dark .lbl{color:#aa9262}
+.dark h2{color:#fff}
+.dark .big{max-width:760px;margin:26px auto 0;font-family:'Montserrat',sans-serif;font-weight:500;font-size:24px;line-height:1.4;color:#d9c79b}
+.dark .prose p{color:#d4d2cc}
+.dark .prose p.em{color:#fff;border-left-color:#aa9262}
+.fmt{margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:28px;text-align:left}
+.fmt>div{border:1px solid #e7e6e3;border-radius:6px;padding:28px 28px 14px;background:#fff}
+.fmt h3{font-size:20px}
+.fmt p{margin:10px 0 16px;font-size:16px;line-height:1.65;font-weight:300;color:#4a4a4a}
+.unsure{margin:44px auto 0;max-width:640px;padding:30px 28px;background:#fff;border:1px solid #e7e6e3;border-radius:6px}
+.unsure h3{font-size:20px}
+.unsure p{margin:10px 0 18px;font-size:16px;line-height:1.65;font-weight:300;color:#4a4a4a}
+.close .cl{font-size:18px;line-height:1.6;font-weight:300;color:#4a4a4a;margin:16px 0 0}
+.close .cl+.btn{margin-top:26px}
+@media(max-width:900px){.meth{grid-template-columns:1fr;gap:30px}.fmt{grid-template-columns:1fr}.lst2{grid-template-columns:1fr}.dark{padding:50px 0 44px}.dark .big{font-size:20px}.prose p{font-size:16px}.prose p.em{font-size:18px}}
+</style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KDWPQ7NB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -233,14 +273,17 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
   <div class="card">
     <div class="copy">
       <div class="eyebrow"><div class="rule"></div><div class="lbl">Free Zoom consultation</div></div>
-      <h1>In-home dog training in Tampa Bay.</h1>
-      <p>Private, one-on-one training in your own home, where your dog’s behavior actually happens. Your trainer comes to you, coaches you in person, and is a text or call away between sessions.</p>
-      <p>Start with a free Zoom consultation with a dog behavior specialist and leave with a clear plan of action and a personalized quote.</p>
-      <ul class="lpts"><li>Training in your home, your yard and on your walks</li><li>Serving Tampa Bay</li><li>Free consultation by Zoom, from your couch</li></ul>
+      <h1>Beyond Obedience. Real Behavioral Change.</h1>
+      <p>We go beyond teaching commands to transform the relationship between you and your dog. From everyday behavioral challenges to complex cases where conventional training has failed, our approach addresses the foundation of behavior to create meaningful, lasting change.</p>
+      <p class="herocta"><a class="btn" href="#calendar" data-cta="hero">Book Your Free Consultation</a></p>
+      <ul class="lpts"><li>Serving the Tampa Bay area, Florida</li><li>Complimentary consultation by Zoom, no obligation</li><li>A personalized training plan and an individual quote</li></ul>
     </div>
     <div class="calcol" id="calendar">
-      <h2>Book your free Zoom consultation</h2>
-      <div class="sub">30 to 60 minutes on Zoom with a dog behavior specialist. Join with your significant other if you can.</div>
+      <h2>Every Dog Is Different. Your Training Plan Should Be Too.</h2>
+      <div class="cc"><p>No two dogs, households, or behavioral challenges are alike. That’s why we don’t recommend a training program before getting to know you and your dog.</p>
+      <p>Your free consultation gives us the opportunity to understand your situation, discuss your training goals, and walk you through our methodology. You’ll receive a personalized training plan, a clear understanding of what to expect, and an individual quote tailored to your needs.</p>
+      <p class="cb">Complimentary consultation via Zoom. No obligation.</p></div>
+      <div class="sub">30 to 60 minutes on Zoom. Join with your significant other if you can.</div>
       <div class="calbox"><iframe src="https://tyonilo.com/book.html" title="Book a free consultation with Sovereign Dog Training" style="width:100%;height:820px;border:0" loading="lazy"></iframe></div><p class="callnote">Prefer to talk? Call or text <a href="tel:+18132133345" data-loc="booking">813 213 3345</a> or email <a href="mailto:sam@sovereigndogtraining.com">sam@sovereigndogtraining.com</a>.</p>
     </div>
   </div>
@@ -248,94 +291,131 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
 
 <section class="sec">
   <div class="in">
-    <div class="lbl">What we do</div>
-    <h2>We teach you, so it lasts</h2>
-    <p class="lead">We focus on teaching dog parents, instead of training the dog for you.</p>
-    <div class="three">
-      <div><div class="rule"></div><h3>One-on-one coaching</h3><p>Your own personal behavior coach and a customized plan built around your dog and your goals.</p></div>
-      <div><div class="rule"></div><h3>We come to you</h3><p>Your trainer comes to your home in the Tampa Bay area, so you learn the skills right where the behavior actually happens.</p></div>
-      <div><div class="rule"></div><h3>Support between sessions</h3><p>Direct access to your coach by text or phone call, so you are never figuring it out alone.</p></div>
+    <div class="lbl">Behavior before obedience</div>
+    <h2>A Dog Can Be Obedient and Still Have Behavior Problems.</h2>
+    <div class="prose">
+      <p>Your dog may know how to sit, stay, and lie down. But does any of that matter when they’re lunging at another dog, barking uncontrollably, or pulling you down the street?</p>
+      <p>Knowing a command and responding to it reliably under real-life circumstances are two very different things.</p>
+      <p>Conventional obedience training focuses primarily on teaching dogs what to do. At Sovereign Dog Training, we go deeper. We address the behavioral dynamics that determine how your dog responds to you, their environment, and the situations they encounter.</p>
+      <p class="em">Because teaching more commands is not the same as resolving a behavior problem.</p>
     </div>
+  </div>
+</section>
+
+<section class="grey" style="padding:80px 0">
+  <div class="in">
+    <div class="lbl">The Sovereign methodology</div>
+    <h2>Change the Relationship. Change the Behavior.</h2>
+    <div class="meth">
+      <div class="prose" style="margin:0">
+        <p><b>Reliable obedience is built on a foundation of trust, respect, and leadership.</b></p>
+        <p>Our training methodology begins by fundamentally reshaping the dynamic between you and your dog. Through establishing healthy pack dynamics, clear communication, and consistent boundaries, we teach you how to become the confident, trusted leader your dog can look to for guidance.</p>
+        <p>Only once that foundation is established do we build upon it with obedience training.</p>
+        <p>The objective is not simply a dog that knows commands. It’s a dog that looks to you for direction, responds to your guidance, and can navigate everyday life with greater confidence and stability.</p>
+      </div>
+      <ol class="pyr" aria-label="How behavior is built: relationship first, then behavior, then obedience">
+        <li class="p3"><b>Obedience</b></li>
+        <li class="p2"><b>Behavior</b><span>Responsiveness · Boundaries</span></li>
+        <li class="p1"><b>The Relationship</b><span>Trust · Respect · Leadership</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="in">
+    <div class="lbl">Difficult-case specialization</div>
+    <h2>Difficult Dogs Are Not Lost Causes.</h2>
+    <div class="prose">
+      <p>Have you worked with trainers before without seeing meaningful improvement? Been told your dog’s behavior is too severe, too ingrained, or simply beyond help?</p>
+      <p>Complex behavioral challenges are where our approach comes into its own.</p>
+      <p>By addressing the foundations of behavior rather than focusing solely on obedience, we are equipped to work with challenges that extend well beyond the scope of conventional dog training.</p>
+    </div>
+    <ul class="lst2"><li>Aggression toward people or other animals</li><li>Severe leash reactivity</li><li>Resource guarding</li><li>Separation anxiety</li><li>Destructive behavior</li><li>Excessive barking</li><li>Fear and insecurity</li><li>Persistent pulling and lack of responsiveness</li></ul>
+    <div class="prose">
+      <p>Whether you’re addressing everyday behavioral challenges or dealing with a situation that has left you feeling out of options, we believe your dog deserves an approach that goes beyond the conventional.</p>
+    </div>
+    <p style="margin-top:26px"><a class="btn" href="#calendar" data-cta="cases">Book Your Free Consultation</a></p>
+  </div>
+</section>
+
+<section class="grey" style="padding:80px 0"><div class="in fnd" style="max-width:900px"><img src="/img/sam.png" alt="Sam Ivy with his dog" loading="lazy"><div>
+<div class="lbl">A note from Sam</div><h2 style="margin-top:12px">Don’t Give Up on Your Dog.</h2>
+<p class="lead">I believe dog training should be about far more than teaching a dog to sit, stay, or come when called. It should give you the ability to understand your dog, communicate effectively, and become the person your dog looks to for guidance.</p>
+<p class="lead" style="margin-top:14px">Too often, dog owners are left feeling frustrated and defeated after investing in training that never truly addressed their dog’s behavior. Some are even told that their dog is beyond help.</p>
+<p class="lead" style="margin-top:14px">That’s precisely why our approach is different.</p>
+<p class="lead" style="margin-top:14px">We don’t just teach dogs commands. We teach people how to fundamentally change the relationship they have with their dogs. Because the knowledge and skills you gain through training should stay with you for the rest of your dog’s life.</p>
+<p class="lead" style="margin-top:14px"><b>And that starts with you.</b></p>
+<p class="sig">Sam Ivy<span>Owner and Master Trainer, Sovereign Dog Training</span></p>
+<p style="margin-top:22px"><a class="btn" href="/about" style="background:#fff;border:1px solid #d9d8d4;color:#232323">Meet Sam</a></p>
+</div></div></section>
+
+<section class="dark">
+  <div class="in">
+    <div class="lbl">Owner empowerment</div>
+    <h2>No One Should Be Training Your Dog But You.</h2>
+    <p class="big">Your dog doesn’t need to listen to us. Your dog needs to listen to you.</p>
+    <div class="prose">
+      <p>A dog that behaves beautifully for a professional trainer is not necessarily a well-trained dog in the hands of its owner.</p>
+      <p>That’s the fundamental limitation of training programs that take the owner out of the equation. The trainer may achieve impressive results, but without the knowledge and skills to maintain those results, owners often find themselves facing the same behavioral challenges once the training ends.</p>
+      <p>At Sovereign Dog Training, you are an active participant in every stage of the process. We don’t simply work on your dog’s behavior. We teach you how to understand it, influence it, and manage it independently.</p>
+      <p class="em">Our goal is to make you capable of sustaining your dog’s progress long after our work together is complete.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="in">
+    <div class="lbl">Training formats</div>
+    <h2>Real-Life Training for Real-Life Behavior.</h2>
+    <div class="prose">
+      <p>A dog’s behavior is highly situational. What works in a training facility doesn’t necessarily translate to your living room, your neighborhood, or your daily routine.</p>
+      <p>That’s why our training takes place in your dog’s own environment, where behavioral challenges actually occur and where meaningful change needs to happen.</p>
+    </div>
+    <div class="fmt">
+      <div><div class="rule"></div><h3>In-Home Training</h3><p>We work directly with you and your dog in the context of your everyday life. This allows us to address behavioral challenges where they occur, account for the dynamics of your household, and develop practical solutions that translate directly into your daily routine.</p></div>
+      <div><div class="rule"></div><h3>Virtual Training</h3><p><i>Sometimes, the most productive thing a trainer can do is remove themselves from the immediate environment.</i></p><p>Virtual training allows your dog to interact naturally with you, without the distraction or influence of an unfamiliar person in the home. With real-time professional guidance, you put the techniques into practice yourself, strengthening your skills, improving retention, deepening your dog’s responsiveness to you, and building the confidence to manage behavior independently.</p></div>
+    </div>
+    <div class="prose"><p class="em">Both formats serve the same purpose: to equip you with the knowledge and practical skills to achieve and sustain meaningful behavioral change.</p></div>
     <div class="note">We don't offer boarding, board-and-train or group classes.</div>
   </div>
 </section>
 
-<section style="padding:0 0 80px">
-  <div class="in proof" style="max-width:1000px">
-    <img src="img/coach.jpg" alt="Dog parent relaxing with her dog at home" loading="lazy" />
-    <div>
-      <div class="lbl">Why it works</div>
-      <h2>When nothing else worked</h2>
-      <p>Many dog parents come to us after everything else they tried didn't work. This isn't cookie-cutter sit-stay-come training. It's serious behavior modification.</p>
-      <div class="pill"><span>In-person, in-home training across Tampa Bay</span></div>
-    </div>
-  </div>
-</section>
+<section class="grey" style="padding:80px 0"><div class="in">
+<div class="lbl">Our programs</div><h2>Different Goals. One Solid Foundation.</h2>
+<p class="lead">From resolving complex behavioral challenges to achieving advanced obedience and specialized skills, our programs are built around the individual needs of you and your dog.</p>
+<div class="cg">
+<a class="mcard" href="/proper-pack-behavior"><img class="cpic" src="/img/pages/ppb.webp" alt="" loading="lazy"><h3>Proper Pack Behavior Course</h3><p>Address the behavioral challenges that disrupt your everyday life. Establish clear communication, healthy boundaries, and the foundation of trust, respect, and leadership that meaningful behavioral change requires.</p><span class="more">Learn more</span></a>
+<a class="mcard" href="/comprehensive-course"><img class="cpic" src="/img/pages/comp.webp" alt="" loading="lazy"><h3>The Comprehensive Course</h3><p>A complete approach to behavior and obedience. Build a solid behavioral foundation and develop the practical skills and reliable responsiveness you need for everyday life with your dog.</p><span class="more">Learn more</span></a>
+<a class="mcard" href="/off-leash-course"><img class="cpic" src="/img/pages/offleash.webp" alt="" loading="lazy"><h3>Off-Leash Course</h3><p>Freedom begins with reliability. Develop advanced responsiveness and the confidence to enjoy greater freedom together, wherever off-leash activity is safe and permitted.</p><span class="more">Learn more</span></a>
+<a class="mcard" href="/service-dog-course"><img class="cpic" src="/img/pages/service-dog.webp" alt="" loading="lazy"><h3>Service Dog Course</h3><p>When reliability matters most. Develop the behavioral foundation, advanced obedience, and specialized task skills required for your dog’s individual service role.</p><span class="more">Learn more</span></a>
+</div>
+<div class="unsure"><h3>Not sure which program is right for you?</h3><p>That’s exactly what your complimentary consultation is for. We’ll help you determine which training approach best suits your dog, your circumstances, and your goals.</p><a class="btn" href="#calendar" data-cta="programs">Book Your Free Consultation</a></div>
+</div></section>
+
+<section class="sec"><div class="in">
+<div class="lbl">How to get started</div><h2>Your Training Journey Starts Here.</h2>
+<div class="steps">
+<div><i>1</i><h3>Let’s get to know you and your dog.</h3><p>During your complimentary Zoom consultation, we’ll discuss your dog’s behavior, your circumstances, and your training goals.</p></div>
+<div><i>2</i><h3>Get a personalized plan.</h3><p>We’ll explain our recommendations, outline what your training program will look like, and provide an individual quote.</p></div>
+<div><i>3</i><h3>Start building lasting change.</h3><p>Work one-on-one with your behavior coach, developing the knowledge and practical skills to transform your relationship with your dog.</p></div></div>
+<p style="margin-top:34px"><a class="btn" href="#calendar" data-cta="steps">Schedule Your Free Consultation</a></p>
+</div></section>
 
 <section class="grey" style="padding:72px 0">
   <div class="faq">
-    <h2>Common questions</h2>
-    <div class="list"><div class='fi'><button class='fq' type='button' aria-expanded='false'>What makes Sovereign training so different from other dog training programs?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>Sovereign training is owner-focused, highly personalized, and designed to go far beyond basic sit-stay-come obedience.</p><p>Instead of handing you generic advice, you work one-on-one with an experienced professional who shows you exactly how to communicate with your dog. We don’t just explain what to do, we watch you train in real time, correct things on the spot, and make sure you understand why each step works.</p><p>The result is clarity, confidence, and a dog that responds reliably in real-life situations, not just during practice.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>Where are you located?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>We’re based in the Tampa Bay area.</p><p>When you book your free consultation, we’ll confirm that your home is within our service area, so you know right away whether we can help.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>How much do the courses cost?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>We offer a wide range of structured training packages, designed to address different goals and behavior challenges.</p><p>We do not offer per-session pricing. Instead, we recommend a complete, personalized training plan that creates real, lasting change. During your free consultation, we’ll explain the available options and suggest a program that works for your dog and your budget.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>Is this in-home training?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>Yes. Training is built around your home, where your dog’s real-life behavior happens.</p><p>There’s no need to take your dog anywhere or send them away. The focus is on helping you create calm, reliable behavior in the environment where you and your dog actually live.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>How does the consultation work?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>The free consultation is a 30 to 60 minute Zoom call, which makes it easy to schedule and lets you and your family join from wherever you are.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>Is this a good fit for serious behavior issues?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>Yes. Many dog parents come to us after trying other training options without success.</p><p>Our approach is designed to address behavior at its root, not just manage symptoms. During your consultation, we will explain why this training works, even in cases where previous attempts have failed.</p><p>This is not a surface-level program. It is a structured system built specifically for real behavior change.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>What types of dogs do you work with?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>We work with all breeds, sizes, and ages, including puppies, adult dogs, and seniors. Our programs are especially effective for dogs with:</p><ul><li>Behavior challenges</li><li>Anxiety or reactivity</li><li>High energy or impulsivity</li><li>Inconsistent obedience</li><li>Household or real-world reliability issues</li></ul><p>Every training plan is adapted to the dog in front of us. There is no one-size-fits-all approach.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>How long does it usually take to see results?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>If you follow your coach’s instructions, you will typically see changes in behavior quickly. Because you are actively training your dog from the very beginning, with real-time guidance and correction, you’re not waiting weeks to understand what works.</p><p>Long-term success depends on consistency. The difference is that, unlike many other training programs, you are never left guessing. You maintain the structure and the results because you were the one who built them from the start.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>What kind of commitment is required from me?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>Your involvement is essential, but you’re never left on your own.</p><p>Most clients meet with their coach one to two times per week for one hour. Between sessions, your coach gives you clear “homework”: specific skills to practice, rules to implement, and adjustments to make at home. Plan to work with your dog at least 15 to 20 minutes per day.</p><p>Between sessions you always have direct access to your coach by text message, so questions get answered as they come up.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>What’s the best way to find out if this is a good fit?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>The best first step is a free, dedicated one-on-one consultation with a dog behavior specialist.</p><p>This conversation is educational. We’ll discuss your dog, your goals, and your challenges, and explain exactly what a Sovereign training program can do for you and your dog, so you can make an informed decision with confidence.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>I’m not ready to make a decision yet. I just want more information.<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>That’s exactly what the free consultation is for. The goal is to help you understand your options, what your dog actually needs, and whether a Sovereign training program is the right fit. Even if you decide not to move forward, you’ll leave with clarity and direction.</p></div></div></div></div>
+    <h2>Your Questions, Answered.</h2>
+    <div class="list"><div class='fi'><button class='fq' type='button' aria-expanded='false'>What makes Sovereign different from other dog trainers?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>We focus on behavior before obedience, establishing trust, respect, leadership and clear communication. We coach you directly so that you can apply what you learn in everyday life.</p><p>Instead of handing you generic advice, you work one-on-one with an experienced professional who shows you exactly how to communicate with your dog. We don’t just explain what to do, we watch you train in real time, correct things on the spot, and make sure you understand why each step works.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>Can you help if other training programs have failed?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>We specialize in complex behavioral challenges, including aggression, reactivity and destructive behavior. During your consultation, we’ll discuss your dog’s history and determine what approach is appropriate for your situation.</p><p>Our approach is designed to address behavior at its root, not just manage symptoms.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>Why do I need to participate in the training?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>Your dog’s progress needs to translate into everyday life with you. By practicing with professional guidance, you develop the skills to maintain that progress after training ends.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>How does virtual training work?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>Your coach guides you in real time while you work with your dog in your own environment. This allows you to practice directly without the distraction of an unfamiliar person in the home.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>Where do you provide training?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>We currently serve the Tampa Bay area. Training takes place in your dog’s own environment, either in your home or virtually with real-time coaching. Contact us or book a consultation to discuss your location and which format fits your situation.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>How much does training cost?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>We tailor our recommendations to your dog’s behavior, your circumstances and your goals. You’ll receive a personalized training plan and individual quote during your free consultation.</p><p>We do not offer per-session pricing. Instead, we recommend a complete, personalized training plan that creates real, lasting change.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>What happens during the consultation?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>We’ll discuss your dog’s behavior and your goals, explain our methodology and recommend a personalized training plan with an individual quote. The consultation is complimentary, takes place via Zoom, usually lasts 30 to 60 minutes and carries no obligation.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>What types of dogs do you work with?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>We work with all breeds, sizes, and ages, including puppies, adult dogs, and seniors. Our programs are especially effective for dogs with:</p><ul><li>Behavior challenges</li><li>Anxiety or reactivity</li><li>High energy or impulsivity</li><li>Inconsistent obedience</li><li>Household or real-world reliability issues</li></ul><p>Every training plan is adapted to the dog in front of us. There is no one-size-fits-all approach.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>How long does it usually take to see results?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>If you follow your coach’s instructions, you will typically see changes in behavior quickly. Because you are actively training your dog from the very beginning, with real-time guidance and correction, you’re not waiting weeks to understand what works.</p><p>Long-term success depends on consistency. The difference is that, unlike many other training programs, you are never left guessing. You maintain the structure and the results because you were the one who built them from the start.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>What kind of commitment is required from me?<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>Your involvement is essential, but you’re never left on your own.</p><p>Most clients meet with their coach one to two times per week for one hour. Between sessions, your coach gives you clear “homework”: specific skills to practice, rules to implement, and adjustments to make at home. Plan to work with your dog at least 15 to 20 minutes per day.</p><p>Between sessions you always have direct access to your coach by text message, so questions get answered as they come up.</p></div></div></div><div class='fi'><button class='fq' type='button' aria-expanded='false'>I’m not ready to make a decision yet. I just want more information.<svg viewBox='0 0 24 24'><polyline points='6 9 12 15 18 9'/></svg></button><div class='fb'><div><p>That’s exactly what the free consultation is for. The goal is to help you understand your options, what your dog actually needs, and whether a Sovereign training program is the right fit. Even if you decide not to move forward, you’ll leave with clarity and direction.</p></div></div></div>
   </div>
+</div>
 </section>
-<section class="sec" style="padding-top:20px"><div class="in">
-<div class="lbl">Sound familiar?</div><h2>When your dog’s behavior feels out of control</h2>
-<p class="lead">If your dog is challenging you and ignoring every boundary you try to set, you are probably feeling:</p>
-<div class="three prob" style="margin-top:26px">
-<div><div class="rule"></div><h3>Frustrated and helpless</h3><p>The constant struggle wears you down, and you just don’t know how to change the situation.</p></div>
-<div><div class="rule"></div><h3>Embarrassed and afraid</h3><p>Your dog’s behavior is embarrassing, and maybe you are even afraid of what they will do next.</p></div>
-<div><div class="rule"></div><h3>Guilty</h3><p>You feel like you are not a good dog parent, and that you failed your dog.</p></div></div>
-<p style="margin-top:28px;font-size:17px;line-height:1.7;font-weight:300;color:#4a4a4a">To make matters worse, you may have hired a “professional” dog trainer, your dog learned a few obedience commands, and the core behavior issues did not change. Precious time, money and effort wasted, and the frustration only increases. You might start to think your dog is just “untrainable”.</p>
-<p style="margin-top:14px;font-size:17px;line-height:1.7;font-weight:300;color:#4a4a4a">Imagine if you could just tell your dog “no” and they would listen to you, every time, not just when they feel like it. A real companion, a team player.</p>
-</div></section>
-<section class="grey" style="padding:72px 0"><div class="in">
-<div class="lbl">Why traditional training often fails</div><h2>3 common misconceptions about dog training</h2>
-<div class="three" style="margin-top:30px">
-<div><div class="rule"></div><h3>“I need a trainer to train my dog for me.”</h3><p>False. If someone else trains your dog, your dog learns to respect that person, not you. Respect is not transferable. You must be actively involved from day one, minute one.</p></div>
-<div><div class="rule"></div><h3>“My dog is a problem and needs to be fixed.”</h3><p>False. There is nothing wrong with your dog. You treated your dog like you would treat your child, with the best intentions, but dogs don’t understand “human”. A lapse in communication made things turn sour.</p></div>
-<div><div class="rule"></div><h3>“Obedience training will make my dog behave.”</h3><p>False. “Sit”, “stay” and “come” will not eliminate core behavior issues. All the obedience your dog has learned goes out the window when your dog gets triggered or distracted.</p></div></div>
-</div></section>
-<section class="sec"><div class="in">
-<div class="lbl">Our approach</div><h2>An innovative approach that makes all the difference</h2>
-<p class="lead">An owner-focused approach built for lasting results and a better relationship with your dog.</p>
-<div class="steps">
-<div><i>1</i><h3>Empowering dog owners</h3><p>We teach you to communicate with your dog the right way, so your dog understands you and accepts the boundaries you set.</p></div>
-<div><i>2</i><h3>A solid foundation</h3><p>Before any obedience work, we build trust and respect: your dog learns to focus on you, listen to you, and trust your leadership.</p></div>
-<div><i>3</i><h3>Expert guidance</h3><p>Not a cookie-cutter video course. You work 1-on-1 with an experienced dog behavior expert, and your course is tailored to you.</p></div></div>
-</div></section>
-<section class="grey" style="padding:72px 0"><div class="in">
-<div class="lbl">Our courses</div><h2>Fast and lasting results with our expert dog behavior courses</h2>
-<div class="cg">
-<a class="mcard" href="/proper-pack-behavior"><img class="cpic" src="/img/pages/ppb.webp" alt="" loading="lazy"><h3>Proper Pack Behavior Course</h3><p>Aggression. Barking. Jumping. Chewing. Pulling. We work on all of it. This is where good behavior begins.</p><span class="more">Learn more</span></a>
-<a class="mcard" href="/comprehensive-course"><img class="cpic" src="/img/pages/comp.webp" alt="" loading="lazy"><h3>The Comprehensive Course</h3><p>A total behavior make-over, built for owners who want it all. Full foundation, full obedience, full transformation.</p><span class="more">Learn more</span></a>
-<a class="mcard" href="/off-leash-course"><img class="cpic" src="/img/pages/offleash.webp" alt="" loading="lazy"><h3>Off-Leash Course</h3><p>Off-leash freedom, the ultimate goal. We build the foundation first, so when the leash comes off, you know they will listen.</p><span class="more">Learn more</span></a>
-<a class="mcard" href="/service-dog-course"><img class="cpic" src="/img/pages/service-dog.webp" alt="" loading="lazy"><h3>Service Dog Course</h3><p>When reliability isn’t optional. Built for dogs that need to perform at any moment, in any situation.</p><span class="more">Learn more</span></a>
-</div></div></section>
-<section class="sec"><div class="in fnd" style="max-width:900px"><img src="/img/sam.png" alt="Sam with his dog" loading="lazy"><div>
-<div class="lbl">A note from Sam</div><h2 style="margin-top:12px">Don’t give up on your dog</h2>
-<p class="lead">No matter how frustrated you may be at the moment, you can re-build your relationship with your dog. If your dog is not listening to you, it’s not because there is something “wrong” with your dog. It’s because no one has taught you how to control their behavior.</p>
-<p class="lead" style="margin-top:14px">I come to your home, see how you and your dog actually live, and coach you in person, so the changes stick long after our sessions end.</p>
-<p style="margin-top:22px"><a class="btn" href="/about" style="background:#fff;border:1px solid #d9d8d4;color:#232323">Meet Sam</a></p>
-</div></div></section>
-<section class="sec" style="padding-top:80px">
-  <div class="in">
-    <div class="lbl">How it works</div>
-    <h2>What happens after you book</h2>
-    <div class="steps">
-      <div><i>1</i><h3>We talk on Zoom</h3><p>In a free Zoom consultation, a dog behavior specialist learns about your dog, your situation and your goals.</p></div>
-      <div><i>2</i><h3>You get a plan and a quote</h3><p>A clear plan of action, with options that fit your budget.</p></div>
-      <div><i>3</i><h3>We come to your home</h3><p>If it is the right fit, your trainer comes to your home and you start training in person. If not, you still leave with clarity.</p></div>
-    </div>
-  </div>
-</section>
-
-
 
 <section class="close">
   <div class="in" style="max-width:700px">
-    <h2>Ready to get a plan for your dog?</h2>
-    <a class="btn" href="#calendar" data-cta="closing">Pick a time</a>
-    <p>Or call <a href="tel:+18132133345" data-loc="closing">813 213 3345</a></p>
+    <h2>Discover What Your Relationship With Your Dog Could Be.</h2>
+    <p class="cl">A different approach to training. A deeper understanding of your dog. The skills to make lasting change possible.</p>
+    <a class="btn" href="#calendar" data-cta="closing">Book Your Free Consultation</a>
+    <p>Serving the Tampa Bay area, Florida. Or call <a href="tel:+18132133345" data-loc="closing">813 213 3345</a></p>
   </div>
 </section>
 </main>
