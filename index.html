@@ -80,7 +80,7 @@ h1,h2,h3{font-family:'Montserrat',system-ui,sans-serif;font-weight:500;margin:0}
 .calbox iframe{display:block;width:100%;height:820px;border:0;overflow:hidden}.callnote{margin:14px 0 0;font-size:14px;line-height:1.55;color:#6e6e6e;text-align:center}.callnote a{color:#7e6a3b;text-decoration:underline}
 /* sections */
 .sec{padding:88px 0 72px}
-.grey{background:#f6f6f5}
+.grey{background:#f7f4ef}
 .in{max-width:1000px;margin:0 auto;padding:0 40px;text-align:center}
 .in h2{margin-top:14px;font-size:32px;line-height:1.2}
 .lead{margin:16px auto 0;font-size:18px;line-height:1.65;font-weight:300;color:#4a4a4a;max-width:620px}
@@ -183,7 +183,7 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
 .mcard .cpic{width:120px;height:120px;object-fit:cover;border-radius:6px;display:block;margin:0 0 4px}
 .fnd{display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:center;text-align:left}.fnd img{width:100%;height:auto;display:block;background:#f3eee3;border-radius:8px}
 @media(max-width:700px){.fnd{grid-template-columns:1fr;text-align:center}.fnd img{max-width:220px;margin:0 auto}}
-.mf{background:#f6f6f5;padding:44px 20px 100px;font-size:14px;color:#4a4a4a;margin-top:0}
+.mf{background:#f7f4ef;padding:44px 20px 100px;font-size:14px;color:#4a4a4a;margin-top:0}
 .mf .ft{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
 .mf b{display:block;font-family:'Montserrat',sans-serif;font-weight:500;font-size:14px;color:#232323;margin-bottom:10px}
 .mf a{display:block;text-decoration:none;padding:3px 0}
@@ -257,9 +257,9 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
 .ctext .sub2{margin-top:18px;font-size:15px;line-height:1.5;color:#6e6e6e;padding-top:16px;border-top:1px solid #e7e6e3}
 .calcol .calbox{margin-top:0}
 .pyrfig{margin:0;width:100%}.pyrfig svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
-.samsec{background:#f6f6f5;padding:80px 0}
+.samsec{background:#f7f4ef;padding:80px 0}
 .samin{max-width:1100px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:minmax(0,480px) minmax(0,1fr);gap:60px;align-items:start}
-.samph{align-self:start;border-radius:999px 999px 8px 8px;overflow:hidden;background:#eeeadf}
+.samph{align-self:start;overflow:hidden;background:transparent}
 .samph img{position:relative;display:block;width:100%;height:auto}
 .samtx{padding-bottom:0;text-align:left}
 .samtx h2{margin-top:12px;font-size:34px;line-height:1.2}
@@ -268,7 +268,7 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
 .samtx .sig{margin-top:22px}
 .sig .sigimg{display:block;width:320px;max-width:80%;height:auto;margin:0 0 4px -12px}
 .samtx .samcta{margin-top:22px}
-.fmtsec{background:#f6f3ec}
+.fmtsec{background:#fff}
 .fmtsec .lbl{color:#7e6a3b}
 .fmtsec .prose p{color:#3c3c3c}
 .fmtsec .fmt>div{background:#fff;border:0;border-top:2px solid #aa9262;box-shadow:0 6px 22px rgba(60,48,20,.06);padding:30px 30px 18px}
@@ -333,21 +333,11 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
  .pull{font-size:19px;padding:24px 22px;gap:14px}.pull .qm{font-size:48px}
 }
 
-/* ---- v4: white / off-white only; shadow cards instead of coloured sections ---- */
-.grey,.samsec,.fmtsec,.dark{background:#faf9f7}
-.meth{background:#fff;border-radius:6px;box-shadow:0 10px 40px rgba(25,25,25,.10);padding:48px 52px}
-.samin{background:#fff;border-radius:6px;box-shadow:0 10px 40px rgba(25,25,25,.10);padding:48px 52px;max-width:1040px}
-.samsec{padding:80px 0}
-.samph{background:transparent;border-radius:0}
-.dark{padding:80px 0;color:#232323}
-.dark .in{background:#fff;border-radius:6px;box-shadow:0 10px 40px rgba(25,25,25,.10);max-width:900px;padding:56px 56px 48px}
-.dark .lbl{color:#7e6a3b}.dark h2{color:#232323}
-.dark .big{color:#7e6a3b}
-.dark .prose p{color:#4a4a4a}.dark .prose p.em{color:#232323;border-left-color:#aa9262}
-.pull{background:#fff;color:#191919;border-left:3px solid #aa9262;border-radius:6px;box-shadow:0 10px 40px rgba(25,25,25,.10)}
-.pull .qm{color:#aa9262}.pull em{color:#7e6a3b;border-bottom:1px solid #aa9262}
-.fmtsec .fmt>div{border-top:0;box-shadow:0 10px 40px rgba(25,25,25,.10)}
-@media(max-width:900px){.meth,.samin{padding:28px 20px}.dark .in{padding:32px 22px}.samin{margin:0 14px;padding:28px 20px}.dark,.samsec{padding:44px 0}.dark .in{margin:0 14px}.meth{margin-top:26px}}
+
+/* ---- v5: sections separated by white / warm off-white / black; shadow only on single elements ---- */
+.pyrfig{background:#fff;border-radius:6px;box-shadow:0 10px 40px rgba(25,25,25,.10);padding:30px 26px}
+.fmtsec .fmt>div{border-top:2px solid #aa9262;box-shadow:0 10px 40px rgba(25,25,25,.10)}
+.mf,footer{background:#f7f4ef}
 </style>
 </head>
 <body>
