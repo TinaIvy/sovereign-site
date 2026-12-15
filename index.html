@@ -338,8 +338,10 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
 .pyrfig{background:#fff;border-radius:6px;box-shadow:0 10px 40px rgba(25,25,25,.10);padding:30px 26px}
 .fmtsec .fmt>div{border-top:2px solid #aa9262;box-shadow:0 10px 40px rgba(25,25,25,.10)}
 .mf,footer{background:#f7f4ef}
+/* calendar on phones: use the full card width so it is not squeezed */
+@media(max-width:900px){.calcol{width:calc(100% + 44px);max-width:none;margin:0 -22px}.calcol .calbox{border-left:0;border-right:0;border-radius:0}.calcol .callnote{padding:0 22px}}
 </style>
-</head>
+<script src="/cal-fit.js" defer></script></head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KDWPQ7NB" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
