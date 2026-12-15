@@ -257,11 +257,11 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
 .ctext .sub2{margin-top:18px;font-size:15px;line-height:1.5;color:#6e6e6e;padding-top:16px;border-top:1px solid #e7e6e3}
 .calcol .calbox{margin-top:0}
 .pyrfig{margin:0;width:100%}.pyrfig svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
-.samsec{background:#f6f6f5;padding:72px 0 0;overflow:hidden}
-.samin{max-width:1100px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:minmax(0,500px) minmax(0,1fr);gap:64px;align-items:end}
-.samph{align-self:end;border-radius:999px 999px 0 0;overflow:hidden;background:#e9dfc6}
+.samsec{background:#f6f6f5;padding:80px 0}
+.samin{max-width:1100px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:minmax(0,480px) minmax(0,1fr);gap:60px;align-items:center}
+.samph{align-self:center;border-radius:999px 999px 8px 8px;overflow:hidden;background:#e9dfc6}
 .samph img{position:relative;display:block;width:100%;height:auto}
-.samtx{padding-bottom:72px;text-align:left}
+.samtx{padding-bottom:0;text-align:left}
 .samtx h2{margin-top:12px;font-size:34px;line-height:1.2}
 .samtx p{margin:16px 0 0;font-size:18px;line-height:1.7;font-weight:300;color:#4a4a4a}
 .samtx p b{font-weight:500;color:#232323}
@@ -294,6 +294,43 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
  .sig .sigimg{margin:0 auto 4px;width:280px}
  .samtx h2{font-size:27px}.samtx p{font-size:16px}
  .pull{font-size:20px;padding:26px 22px;gap:14px}.pull .qm{font-size:64px}
+}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/caveat-500.woff2) format('woff2')}
+
+/* ---- type scale: 40 / 30 / 22 / 17 (+ small print 15, caps labels 12) ---- */
+.hband h1{font-size:40px;line-height:1.15;letter-spacing:-.01em}
+.hband .hs{font-size:17px;line-height:1.65}
+.ctext h2,.in h2,.faq h2,.close h2,.samtx h2{font-size:30px;line-height:1.2}
+.ctext p,.lead,.prose p,.fmt p,.unsure p,.steps p,.close .cl,.fb div,.samtx p{font-size:17px}
+.lst2 li{font-size:17px}
+.ctext .sub2,.callnote,.note,.close p,.mcard p{font-size:15px}
+.prose p.em,.dark .big,.fmt h3,.unsure h3,.steps h3{font-family:'Montserrat',system-ui,sans-serif;font-size:22px;line-height:1.35;font-weight:500}
+.dark .big{color:#d9c79b;max-width:700px}
+.steps i{font-size:30px}
+.mcard h3{font-size:17px;line-height:1.35}
+.fq{font-size:17px}
+.pull{font-weight:500;font-size:22px;line-height:1.45;padding:30px 40px;gap:22px;letter-spacing:0;box-shadow:none}
+.pull .qm{font-size:60px;line-height:.8;margin-top:4px}
+.pull em{background:none;border-bottom:1px solid #aa9262}
+.samtx{font-family:'Caveat',cursive}
+.samtx p{font-family:'Caveat',cursive;font-weight:500;font-size:22px;line-height:1.5;color:#2e2e2e}
+.samtx p b{font-weight:500;color:#191919}
+.samtx h2{font-family:'Montserrat',system-ui,sans-serif}
+.samtx .lbl{font-family:'Jost',sans-serif}
+.samtx .samcta{font-family:'Jost',sans-serif}
+.samtx .sig{margin-top:18px}
+.samtx .sig span{font-family:'Jost',sans-serif;font-size:15px;line-height:1.4}
+.sig .sigimg{width:200px;max-width:70%;margin:0 0 2px -6px}
+@media(max-width:900px){
+ .hband h1{font-size:30px}.hband .hs{font-size:16px}
+ .ctext h2,.in h2,.faq h2,.close h2,.samtx h2{font-size:24px}
+ .ctext p,.lead,.prose p,.fmt p,.unsure p,.steps p,.close .cl,.fb div,.lst2 li{font-size:16px}
+ .prose p.em,.dark .big,.fmt h3,.unsure h3,.steps h3{font-size:19px}
+ .samsec{padding:50px 0}
+ .samin{gap:30px}
+ .samtx p{font-size:20px}
+ .sig .sigimg{width:170px;margin:0 auto 2px}
+ .pull{font-size:19px;padding:24px 22px;gap:14px}.pull .qm{font-size:48px}
 }
 </style>
 </head>
