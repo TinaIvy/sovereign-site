@@ -215,20 +215,11 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
 .herocta{display:none}@media(max-width:900px){.herocta{display:block}.copy .herocta{margin-top:20px}}
 .cc p{margin:14px 0 0;font-size:15px;line-height:1.6;font-weight:300;color:#4a4a4a}
 .cc p.cb{font-weight:500;color:#232323}
-.calcol .cc+.sub{margin:14px 0 14px}
 .prose{max-width:700px;margin:26px auto 0;text-align:left}
 .prose p{margin:0 0 16px;font-size:18px;line-height:1.7;font-weight:300;color:#4a4a4a}
 .prose p b{font-weight:500;color:#232323}
 .prose p.em{font-family:'Montserrat',sans-serif;font-weight:500;font-size:20px;line-height:1.5;color:#232323;border-left:3px solid #aa9262;padding-left:18px;margin-top:24px}
 .meth{margin-top:34px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;text-align:left}
-.pyr{list-style:none;margin:0;padding:0;width:100%;display:flex;flex-direction:column;gap:8px;align-items:center}
-.pyr li{display:block;text-align:center;padding:16px 14px;border-radius:4px;font-size:14px;line-height:1.4}
-.pyr b{display:block;font-family:'Montserrat',sans-serif;font-weight:500;font-size:16px;letter-spacing:.02em}
-.pyr span{display:block;margin-top:3px;font-size:14px;font-weight:300}
-.pyr .p3{width:48%;background:#191919;color:#fff}
-.pyr .p2{width:74%;background:#aa9262;color:#191919}
-.pyr .p1{width:100%;background:#f3eee3;color:#232323;border:1px solid #d9cdb3}
-.pyr .p1 span{color:#6e6e6e}
 .lst2{list-style:none;margin:30px auto 0;padding:0;max-width:700px;display:grid;grid-template-columns:1fr 1fr;gap:6px 36px;text-align:left}
 .lst2 li{position:relative;padding:8px 0 8px 24px;font-size:17px;line-height:1.45;color:#232323;border-bottom:1px solid #ecebe8}
 .lst2 li::before{content:'';position:absolute;left:0;top:21px;width:10px;height:2px;background:#aa9262}
@@ -250,6 +241,58 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
 .close .cl{font-size:18px;line-height:1.6;font-weight:300;color:#4a4a4a;margin:16px 0 0}
 .close .cl+.btn{margin-top:26px}
 @media(max-width:900px){.meth{grid-template-columns:1fr;gap:30px}.fmt{grid-template-columns:1fr}.lst2{grid-template-columns:1fr}.dark{padding:50px 0 44px}.dark .big{font-size:20px}.prose p{font-size:16px}.prose p.em{font-size:18px}}
+
+/* v2 hero + sections */
+.hband{position:relative;background:#f1efea url(/img/hero-shepherd-w3.jpg) right 38%/cover no-repeat}
+.hband::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.95) 0%,rgba(255,255,255,.9) 36%,rgba(255,255,255,.55) 56%,rgba(255,255,255,0) 76%)}
+.hband-in{position:relative;max-width:1100px;margin:0 auto;padding:44px 24px 118px}
+.hband h1{font-size:50px;line-height:1.1;letter-spacing:-.015em;max-width:700px}
+.hband .hs{margin:20px 0 0;max-width:600px;font-size:18px;line-height:1.65;font-weight:300;color:#333}
+.hband .herocta{display:none}
+.wrap{margin-top:-84px}
+.ctext{position:sticky;top:28px;align-self:flex-start}
+.ctext h2{margin-top:18px;font-size:30px;line-height:1.2;letter-spacing:-.01em}
+.ctext p{margin:16px 0 0;font-size:17px;line-height:1.65;font-weight:300;color:#4a4a4a}
+.ctext p.cb{font-weight:500;color:#232323}
+.ctext .sub2{margin-top:18px;font-size:15px;line-height:1.5;color:#6e6e6e;padding-top:16px;border-top:1px solid #e7e6e3}
+.calcol .calbox{margin-top:0}
+.pyrfig{margin:0;width:100%}.pyrfig svg{display:block;width:100%;height:auto;max-width:520px;margin:0 auto}
+.samsec{background:#f6f6f5;padding:72px 0 0;overflow:hidden}
+.samin{max-width:1100px;margin:0 auto;padding:0 40px;display:grid;grid-template-columns:minmax(0,500px) minmax(0,1fr);gap:64px;align-items:end}
+.samph{align-self:end;border-radius:999px 999px 0 0;overflow:hidden;background:#e9dfc6}
+.samph img{position:relative;display:block;width:100%;height:auto}
+.samtx{padding-bottom:72px;text-align:left}
+.samtx h2{margin-top:12px;font-size:34px;line-height:1.2}
+.samtx p{margin:16px 0 0;font-size:18px;line-height:1.7;font-weight:300;color:#4a4a4a}
+.samtx p b{font-weight:500;color:#232323}
+.samtx .sig{margin-top:26px}
+.samtx .samcta{margin-top:22px}
+.fmtsec{background:#ece4d0}
+.fmtsec .lbl{color:#6b5a30}
+.fmtsec .prose p{color:#3c3c3c}
+.fmtsec .fmt>div{background:#fff;border:0;border-top:4px solid #aa9262;box-shadow:0 8px 28px rgba(60,48,20,.10);padding:30px 30px 18px}
+.fmtsec .note{color:#6b5a30}
+.fmtsec .fmt .rule{display:none}
+.pull{margin:34px 0 0;display:flex;gap:26px;align-items:flex-start;text-align:left;background:#191919;border-radius:6px;padding:44px 52px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:31px;line-height:1.3;color:#fff;letter-spacing:-.01em;box-shadow:0 14px 34px rgba(25,25,25,.22)}
+.pull .qm{flex:0 0 auto;font-size:110px;line-height:.78;color:#aa9262;font-weight:700;margin-top:6px}
+.pull em{font-style:normal;color:#d9c79b;background:linear-gradient(transparent 88%,#aa9262 88%)}
+@media(max-width:900px){
+ .hband::before{background:linear-gradient(180deg,rgba(255,255,255,.93),rgba(255,255,255,.86))}
+ .hband-in{padding:30px 20px 78px}
+ .hband h1{font-size:31px;line-height:1.14}
+ .hband .hs{font-size:16px;line-height:1.6;margin-top:14px}
+ .hband .herocta{display:block;margin:20px 0 0}.hband .herocta .btn{display:block;text-align:center;padding:17px 12px}
+ .wrap{margin-top:-52px}
+ .ctext{position:static}
+ .ctext h2{font-size:24px}
+ .ctext p{font-size:16px}
+ .samsec{padding-top:50px}
+ .samin{grid-template-columns:1fr;gap:28px;padding:0 22px}
+ .samtx{order:1;padding-bottom:0;text-align:center}
+ .samph{order:2;max-width:380px;margin:0 auto}
+ .samtx h2{font-size:27px}.samtx p{font-size:16px}
+ .pull{font-size:20px;padding:26px 22px;gap:14px}.pull .qm{font-size:64px}
+}
 </style>
 </head>
 <body>
@@ -265,25 +308,27 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
   </header>
   <nav class="mnav" id="mnav"><a href="/courses">All Courses</a><a class="sub" href="/proper-pack-behavior">Proper Pack Behavior Course</a><a class="sub" href="/comprehensive-course">The Comprehensive Course</a><a class="sub" href="/off-leash-course">Off-Leash Course</a><a class="sub" href="/service-dog-course">Service Dog Course</a><a href="/about">About</a><a href="/faqs">FAQs</a><a href="/contact">Contact</a><a href="/book-now" data-cta="mnav">Book Your Free Consultation</a></nav><script>(function(){var b=document.getElementById("burger"),m=document.getElementById("mnav");if(!b||!m)return;b.addEventListener("click",function(e){e.preventDefault();var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false");});m.addEventListener("click",function(e){if(e.target.tagName==="A")m.classList.remove("open");});})();</script>
 </div>
-<div class="band"></div>
+<div class="hband">
+  <div class="hband-in">
+    <h1>Beyond Obedience.<br>Real Behavioral Change.</h1>
+    <p class="hs">We go beyond teaching commands to transform the relationship between you and your dog. From everyday behavioral challenges to complex cases where conventional training has failed, our approach addresses the foundation of behavior to create meaningful, lasting change.</p>
+    <p class="herocta"><a class="btn" href="#calendar" data-cta="hero">Book Your Free Consultation</a></p>
+  </div>
+</div>
 <span id="top"></span>
 
 <main>
 <div class="wrap">
   <div class="card">
-    <div class="copy">
+    <div class="copy ctext">
       <div class="eyebrow"><div class="rule"></div><div class="lbl">Free Zoom consultation</div></div>
-      <h1>Beyond Obedience. Real Behavioral Change.</h1>
-      <p>We go beyond teaching commands to transform the relationship between you and your dog. From everyday behavioral challenges to complex cases where conventional training has failed, our approach addresses the foundation of behavior to create meaningful, lasting change.</p>
-      <p class="herocta"><a class="btn" href="#calendar" data-cta="hero">Book Your Free Consultation</a></p>
-      <ul class="lpts"><li>Serving the Tampa Bay area, Florida</li><li>Complimentary consultation by Zoom, no obligation</li><li>A personalized training plan and an individual quote</li></ul>
+      <h2>Every Dog Is Different. Your Training Plan Should Be Too.</h2>
+      <p>No two dogs, households, or behavioral challenges are alike. That’s why we don’t recommend a training program before getting to know you and your dog.</p>
+      <p>Your free consultation gives us the opportunity to understand your situation, discuss your training goals, and walk you through our methodology. You’ll receive a personalized training plan, a clear understanding of what to expect, and an individual quote tailored to your needs.</p>
+      <p class="cb">Complimentary consultation via Zoom. No obligation.</p>
+      <div class="sub2">30 to 60 minutes on Zoom. Join with your significant other if you can.</div>
     </div>
     <div class="calcol" id="calendar">
-      <h2>Every Dog Is Different. Your Training Plan Should Be Too.</h2>
-      <div class="cc"><p>No two dogs, households, or behavioral challenges are alike. That’s why we don’t recommend a training program before getting to know you and your dog.</p>
-      <p>Your free consultation gives us the opportunity to understand your situation, discuss your training goals, and walk you through our methodology. You’ll receive a personalized training plan, a clear understanding of what to expect, and an individual quote tailored to your needs.</p>
-      <p class="cb">Complimentary consultation via Zoom. No obligation.</p></div>
-      <div class="sub">30 to 60 minutes on Zoom. Join with your significant other if you can.</div>
       <div class="calbox"><iframe src="https://tyonilo.com/book.html" title="Book a free consultation with Sovereign Dog Training" style="width:100%;height:820px;border:0" loading="lazy"></iframe></div><p class="callnote">Prefer to talk? Call or text <a href="tel:+18132133345" data-loc="booking">813 213 3345</a> or email <a href="mailto:sam@sovereigndogtraining.com">sam@sovereigndogtraining.com</a>.</p>
     </div>
   </div>
@@ -313,11 +358,18 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
         <p>Only once that foundation is established do we build upon it with obedience training.</p>
         <p>The objective is not simply a dog that knows commands. It’s a dog that looks to you for direction, responds to your guidance, and can navigate everyday life with greater confidence and stability.</p>
       </div>
-      <ol class="pyr" aria-label="How behavior is built: relationship first, then behavior, then obedience">
-        <li class="p3"><b>Obedience</b></li>
-        <li class="p2"><b>Behavior</b><span>Responsiveness · Boundaries</span></li>
-        <li class="p1"><b>The Relationship</b><span>Trust · Respect · Leadership</span></li>
-      </ol>
+      <figure class="pyrfig">
+        <svg viewBox="0 0 520 412" role="img" aria-label="Pyramid: the relationship (trust, respect, leadership) is the foundation, behavior (responsiveness, boundaries) is built on it, and obedience sits at the top." xmlns="http://www.w3.org/2000/svg">
+          <polygon points="260,6 343.3,136 176.7,136" fill="#e9dcb8"/>
+          <polygon points="171.5,144 348.5,144 426.7,266 93.3,266" fill="#aa9262"/>
+          <polygon points="88.2,274 431.8,274 510,396 10,396" fill="#2b2b2b"/>
+          <text x="260" y="112" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="600" font-size="19" fill="#191919">Obedience</text>
+          <text x="260" y="199" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="600" font-size="22" fill="#191919">Behavior</text>
+          <text x="260" y="226" text-anchor="middle" font-family="Jost,sans-serif" font-weight="400" font-size="16" fill="#191919">Responsiveness · Boundaries</text>
+          <text x="260" y="326" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="600" font-size="25" fill="#ffffff">The Relationship</text>
+          <text x="260" y="356" text-anchor="middle" font-family="Jost,sans-serif" font-weight="400" font-size="17" fill="#e9dcb8">Trust · Respect · Leadership</text>
+        </svg>
+      </figure>
     </div>
   </div>
 </section>
@@ -339,15 +391,17 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
   </div>
 </section>
 
-<section class="grey" style="padding:80px 0"><div class="in fnd" style="max-width:900px"><img src="/img/sam.png" alt="Sam Ivy with his dog" loading="lazy"><div>
-<div class="lbl">A note from Sam</div><h2 style="margin-top:12px">Don’t Give Up on Your Dog.</h2>
-<p class="lead">I believe dog training should be about far more than teaching a dog to sit, stay, or come when called. It should give you the ability to understand your dog, communicate effectively, and become the person your dog looks to for guidance.</p>
-<p class="lead" style="margin-top:14px">Too often, dog owners are left feeling frustrated and defeated after investing in training that never truly addressed their dog’s behavior. Some are even told that their dog is beyond help.</p>
-<p class="lead" style="margin-top:14px">That’s precisely why our approach is different.</p>
-<p class="lead" style="margin-top:14px">We don’t just teach dogs commands. We teach people how to fundamentally change the relationship they have with their dogs. Because the knowledge and skills you gain through training should stay with you for the rest of your dog’s life.</p>
-<p class="lead" style="margin-top:14px"><b>And that starts with you.</b></p>
+<section class="samsec"><div class="samin">
+<div class="samph"><img src="/img/sam-cutout.webp" width="840" height="1092" alt="Sam Ivy, Owner and Master Trainer, kneeling with his dog" loading="lazy"></div>
+<div class="samtx">
+<div class="lbl">A note from Sam</div><h2>Don’t Give Up on Your Dog.</h2>
+<p>I believe dog training should be about far more than teaching a dog to sit, stay, or come when called. It should give you the ability to understand your dog, communicate effectively, and become the person your dog looks to for guidance.</p>
+<p>Too often, dog owners are left feeling frustrated and defeated after investing in training that never truly addressed their dog’s behavior. Some are even told that their dog is beyond help.</p>
+<p>That’s precisely why our approach is different.</p>
+<p>We don’t just teach dogs commands. We teach people how to fundamentally change the relationship they have with their dogs. Because the knowledge and skills you gain through training should stay with you for the rest of your dog’s life.</p>
+<p><b>And that starts with you.</b></p>
 <p class="sig">Sam Ivy<span>Owner and Master Trainer, Sovereign Dog Training</span></p>
-<p style="margin-top:22px"><a class="btn" href="/about" style="background:#fff;border:1px solid #d9d8d4;color:#232323">Meet Sam</a></p>
+<p class="samcta"><a class="btn" href="/about" style="background:#fff;border:1px solid #d9d8d4;color:#232323">Meet Sam</a></p>
 </div></div></section>
 
 <section class="dark">
@@ -364,7 +418,7 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
   </div>
 </section>
 
-<section class="sec">
+<section class="sec fmtsec">
   <div class="in">
     <div class="lbl">Training formats</div>
     <h2>Real-Life Training for Real-Life Behavior.</h2>
@@ -374,8 +428,9 @@ footer{padding:28px 20px 90px;text-align:center;font-size:13px;color:#8e8e8e}
     </div>
     <div class="fmt">
       <div><div class="rule"></div><h3>In-Home Training</h3><p>We work directly with you and your dog in the context of your everyday life. This allows us to address behavioral challenges where they occur, account for the dynamics of your household, and develop practical solutions that translate directly into your daily routine.</p></div>
-      <div><div class="rule"></div><h3>Virtual Training</h3><p><i>Sometimes, the most productive thing a trainer can do is remove themselves from the immediate environment.</i></p><p>Virtual training allows your dog to interact naturally with you, without the distraction or influence of an unfamiliar person in the home. With real-time professional guidance, you put the techniques into practice yourself, strengthening your skills, improving retention, deepening your dog’s responsiveness to you, and building the confidence to manage behavior independently.</p></div>
+      <div><div class="rule"></div><h3>Virtual Training</h3><p>Virtual training allows your dog to interact naturally with you, without the distraction or influence of an unfamiliar person in the home. With real-time professional guidance, you put the techniques into practice yourself, strengthening your skills, improving retention, deepening your dog’s responsiveness to you, and building the confidence to manage behavior independently.</p></div>
     </div>
+    <blockquote class="pull"><span class="qm" aria-hidden="true">“</span><span class="qt">Sometimes, the most productive thing a trainer can do is <em>remove themselves from the immediate environment.</em></span></blockquote>
     <div class="prose"><p class="em">Both formats serve the same purpose: to equip you with the knowledge and practical skills to achieve and sustain meaningful behavioral change.</p></div>
     <div class="note">We don't offer boarding, board-and-train or group classes.</div>
   </div>
